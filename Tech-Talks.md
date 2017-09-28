@@ -1,5 +1,5 @@
-Technical Lightning Talks
-=========================
+Tech Talks
+==========
 
 * エンジニアとかが雑にLTする会
 * [社内技術勉強会を開催しました - Wondershake 開発者ブログ](http://engineering.wondershake.com/entry/2017/09/15/130843)
