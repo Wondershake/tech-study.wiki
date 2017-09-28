@@ -11,8 +11,8 @@ Tech Talks
 
 # 履歴
 ## 2017/10/12
-* 
-* 
+* by @anzfactory
+* by @k0uki
 * 
 
 ## 2017/09/14
