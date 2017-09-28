@@ -5,6 +5,10 @@ Tech Talks
 * [社内技術勉強会を開催しました - Wondershake 開発者ブログ](http://engineering.wondershake.com/entry/2017/09/15/130843)
 * [雑な社内技術LT会やります – Dropbox Paper](https://paper.dropbox.com/doc/LT-EmucjaKbLDvswnJn9Hnil)
 
+# 進め方
+* 話す
+* 次の発表者を決める 2〜3人
+
 # 履歴
 ## 2017/10/12
 * 
