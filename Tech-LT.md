@@ -6,8 +6,15 @@ Technical Lightning Talks
 * [雑な社内技術LT会やります – Dropbox Paper](https://paper.dropbox.com/doc/LT-EmucjaKbLDvswnJn9Hnil)
 
 # 履歴
+## 2017/10/12
+* 
+* 
+* 
+
 ## 2017/09/14
 * これまで作ってきたものについて by @takumiumiu
 * [イカのある生活](https://paper.dropbox.com/doc/6BsUKmyNkcO8UymHG0Bp0) by @mmyoji
 * [Brainf*ckを実装しよう](https://paper.dropbox.com/doc/Brainfuck-mRGFk3pUmqI7GqbWfc8hE) by @nownabe
 * [DynamoDB and Go (v2)](http://go-talks.appspot.com/github.com/guregu/slides/dynamo/dynamo.slide) by @guregu
+
+[アンケート結果](https://docs.google.com/forms/d/e/1FAIpQLSfVikbKRTYJQPAfxrOsgzDF4TcWU7plPcC-0PO7uM3IQkWXvg/viewanalytics)
