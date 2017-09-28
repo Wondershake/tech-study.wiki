@@ -10,12 +10,12 @@ Tech Talks
 * 次の発表者を決める 2〜3人
 
 # 履歴
-## 2017/10/12
+## #2 2017/10/12
 * by @anzfactory
 * by @k0uki
 * 
 
-## 2017/09/14
+## #1 2017/09/14
 * これまで作ってきたものについて by @takumiumiu
 * [イカのある生活](https://paper.dropbox.com/doc/6BsUKmyNkcO8UymHG0Bp0) by @mmyoji
 * [Brainf*ckを実装しよう](https://paper.dropbox.com/doc/Brainfuck-mRGFk3pUmqI7GqbWfc8hE) by @nownabe
