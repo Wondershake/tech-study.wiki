@@ -16,7 +16,6 @@ Tech Talks
 * by @ws-yuta-saito
 * by @fista
 * by @takumiumiu
-* by @tachiba
 
 ## #02 2017/10/12
 * [イカのある生活-2](https://paper.dropbox.com/doc/2-GNECogqIe4kOhUID1Pt1n) by @mmyoji
