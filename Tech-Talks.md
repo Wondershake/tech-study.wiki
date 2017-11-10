@@ -11,11 +11,18 @@ Tech Talks
 * 次の発表者を決める 2〜3人
 
 # 履歴
-## #03 2017/11/09
-* by @mmyoji
-* by @ws-yuta-saito
-* by @fista
+## #04 
+* by @sskyu
 * by @takumiumiu
+* by @tachiba
+
+## #03 2017/11/09
+* [開発環境](https://docs.google.com/a/wondershake.com/presentation/d/1N-GJVuhqolybT6gRQIqLSsWrsMksL81IGxI1nxgxrHo/edit?usp=sharing) by @ws-yuta-saito
+* [大切なことはすべてCreonが教えてくれた](https://docs.google.com/a/wondershake.com/presentation/d/1dwTMOmAQJLXHol4hCof3Vp49yXGYSotaflEe-WTUqDI/edit?usp=sharing) by @fista
+* My Favorite Youtuber by @mmyoji
+    * [しをたん](https://www.youtube.com/channel/UCVRnss0Ud4UsHoWMgfBuF3A)
+    * [もこう](https://www.youtube.com/user/mokoustream)
+* [HOT PLUG DEMO](http://kawaii.solutions/) by @guregu
 
 ## #02 2017/10/12
 * [イカのある生活-2](https://paper.dropbox.com/doc/2-GNECogqIe4kOhUID1Pt1n) by @mmyoji
