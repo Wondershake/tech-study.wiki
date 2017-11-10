@@ -29,7 +29,7 @@ Tech Talks
 * [milcocoを支えるプロセスとアーキテクチャ](https://docs.google.com/a/wondershake.com/presentation/d/16YATr59D8UImASxPt9cmkkQOH7Kqi_Zay9V0wNVpW4I/edit?usp=sharing) by @k0uki
 * [Learn X Programming Language](https://github.com/EricDykstra/learn-x-programming-language-in-5-minutes-lightning-talk) by @EricDykstra
 * [ゲームとか個人開発についてのさむしんぐ]() by @anzfactory
-* [Selling Go Game at Comiket](https://go-talks.appspot.com/github.com/guregu/slides/comiket/comiket.slide#1) by @gregu
+* [Selling Go Game at Comiket](https://go-talks.appspot.com/github.com/guregu/slides/comiket/comiket.slide#1) by @guregu
 
 ## #01 2017/09/14
 * これまで作ってきたものについて by @takumiumiu
