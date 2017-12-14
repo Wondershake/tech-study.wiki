@@ -11,9 +11,15 @@ Tech Talks
 * 次の発表者を決める 2〜4人
 
 # 履歴
+## #05 2018/01/18
+* by @fista
+* by @EricDykstra
+* by @nownabe
+
 ## #04 2017/12/07
-* by @sskyu
-* by @takumiumiu
+* 開発環境 by @mmyoji
+* Kotlinとかの話 by @takumiumiu
+* ロードバイクの話 by @sskyu
 
 ## #03 2017/11/09
 * [開発環境](https://docs.google.com/a/wondershake.com/presentation/d/1N-GJVuhqolybT6gRQIqLSsWrsMksL81IGxI1nxgxrHo/edit?usp=sharing) by @ws-yuta-saito
