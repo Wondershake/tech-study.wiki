@@ -11,10 +11,18 @@ Tech Talks
 * 次の発表者を決める 2〜4人
 
 # 履歴
+## #06 2018/02/15
+* by @oreshinya
+* by @HirokiTerashima0816
+* by @sskyu
+
 ## #05 2018/01/18
-* by @fista
-* by @EricDykstra
-* by @nownabe
+* DIY America vs Japan by @EricDykstra
+* ARKitを触ってみる by @fista
+* 記事の怪しい画像を自動置換した話 by @nownabe
+* by @guregu
+
+[Tech Talks 5 開催レポート - Wondershake](https://wondershake.qiita.com/nownabe/items/0470730d1e99b9c233ba)
 
 ## #04 2017/12/07
 * 開発環境 by @mmyoji
