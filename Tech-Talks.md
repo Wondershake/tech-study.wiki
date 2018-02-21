@@ -11,10 +11,16 @@ Tech Talks
 * 次の発表者を決める 2〜4人
 
 # 履歴
+## #07 2018/03/15
+* by @mmyoji
+* by @takumiumiu
+
 ## #06 2018/02/15
-* by @oreshinya
-* by @HirokiTerashima0816
-* by @sskyu
+* ねこのススメ by @sskyu
+* 自己紹介がてらCocoaについて語る by @HirokiTerashima0816
+* 自己紹介 by @oreshinya
+
+[🎉 Tech Talks 6 開催レポート 💪🏻 - Wondershake](https://wondershake.qiita.com/nownabe/items/b5f632ab73586f014995)
 
 ## #05 2018/01/18
 * DIY America vs Japan by @EricDykstra
