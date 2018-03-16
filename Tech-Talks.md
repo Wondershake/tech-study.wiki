@@ -11,8 +11,13 @@ Tech Talks
 * 次の発表者を決める 2〜4人
 
 # 履歴
+## #08 2018/04/05
+* by @fista
+* by @EricDykstra
+* by @ws-yuta-saito
+
 ## #07 2018/03/15
-* by @mmyoji
+* LOCARI Adequate Feed 実装の過程 by @mmyoji
 * by @takumiumiu
 
 ## #06 2018/02/15
