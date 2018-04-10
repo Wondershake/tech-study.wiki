@@ -19,9 +19,13 @@ Tech Talks
 * J言語の簡単紹介 by @EricDykstra
 * 犬との暮らし by @fista
 
+[🎉 Tech Talks 8 開催レポート 💪🏻 - Wondershake](https://wondershake.qiita.com/nownabe/items/3ec5287ddfb745816be9)
+
 ## #07 2018/03/15
 * LOCARI Adequate Feed 実装の過程 by @mmyoji
 * by @takumiumiu
+
+[🎉 Tech Talks 7 開催レポート 💪🏻 - Wondershake](https://wondershake.qiita.com/nownabe/items/b096dd451930ec71e130)
 
 ## #06 2018/02/15
 * ねこのススメ by @sskyu
