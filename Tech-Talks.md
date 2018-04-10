@@ -11,10 +11,13 @@ Tech Talks
 * 次の発表者を決める 2〜4人
 
 # 履歴
+## #09 2018/04/26
+
+
 ## #08 2018/04/05
-* by @fista
-* by @EricDykstra
-* by @ws-yuta-saito
+* キーボードについて by @ws-yuta-saito
+* J言語の簡単紹介 by @EricDykstra
+* 犬との暮らし by @fista
 
 ## #07 2018/03/15
 * LOCARI Adequate Feed 実装の過程 by @mmyoji
